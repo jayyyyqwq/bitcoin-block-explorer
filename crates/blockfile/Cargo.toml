@@ -1,0 +1,15 @@
+[package]
+name = "blockfile"
+description = "Reads Bitcoin Core's blk, rev and xor files"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+txdecode.workspace = true
+k256 = { version = "0.13", default-features = false, features = ["arithmetic"] }
+serde.workspace = true
+
+[dev-dependencies]
+bitcoin.workspace = true

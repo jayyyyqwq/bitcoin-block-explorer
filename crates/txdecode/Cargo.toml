@@ -1,0 +1,16 @@
+[package]
+name = "txdecode"
+description = "Zero-copy Bitcoin transaction decoder that can account for every byte"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+sha2.workspace = true
+
+[dev-dependencies]
+bitcoin.workspace = true
+proptest.workspace = true
+serde_json.workspace = true
